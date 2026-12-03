@@ -13,6 +13,7 @@ knitr::opts_chunk$set(collapse = TRUE, comment = "#>", fig.path = "man/figures/R
 # AgriDesign <img src="man/figures/logo.png" align="right" height="139" alt="AgriDesign hexagon logo: a field trial laid out as a Latin square with a maize plant growing from it" />
 
 <!-- badges: start -->
+[![CRAN status](https://www.r-pkg.org/badges/version/AgriDesign)](https://CRAN.R-project.org/package=AgriDesign)
 [![R-CMD-check](https://github.com/luisangelbg/AgriDesign-R/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/luisangelbg/AgriDesign-R/actions/workflows/R-CMD-check.yaml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23603710.svg)](https://doi.org/10.5281/zenodo.23603710)
 <!-- badges: end -->
@@ -31,6 +32,9 @@ line x tester, diallels, North Carolina designs) and plant pathology tools
 ## Installation
 
 ```r
+# from CRAN
+install.packages("AgriDesign")
+
 # development version
 # install.packages("remotes")
 remotes::install_github("luisangelbg/AgriDesign-R")

@@ -5,6 +5,8 @@
 
 <!-- badges: start -->
 
+[![CRAN
+status](https://www.r-pkg.org/badges/version/AgriDesign)](https://CRAN.R-project.org/package=AgriDesign)
 [![R-CMD-check](https://github.com/luisangelbg/AgriDesign-R/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/luisangelbg/AgriDesign-R/actions/workflows/R-CMD-check.yaml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23603710.svg)](https://doi.org/10.5281/zenodo.23603710)
 <!-- badges: end -->
@@ -24,6 +26,9 @@ AUDPS). It is written in base R only and depends on no other package.
 ## Installation
 
 ``` r
+# from CRAN
+install.packages("AgriDesign")
+
 # development version
 # install.packages("remotes")
 remotes::install_github("luisangelbg/AgriDesign-R")
@@ -223,7 +228,7 @@ found with other software.
 
     Barrera-Guzmán L (2026). _AgriDesign: Design and Analysis of Agricultural Experiments_.
     doi:10.5281/zenodo.23603710 <https://doi.org/10.5281/zenodo.23603710>. R package version
-    1.0.0, <https://github.com/luisangelbg/AgriDesign-R>.
+    1.0.1, <https://github.com/luisangelbg/AgriDesign-R>.
 
 ## Licence
 

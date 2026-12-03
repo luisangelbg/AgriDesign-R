@@ -1,3 +1,9 @@
+# AgriDesign 1.0.1
+
+* The help pages of the example data sets now state their source: they are
+  simulated data, created as teaching examples, not results of real trials.
+* The README shows how to install the package from CRAN.
+
 # AgriDesign 1.0.0
 
 First public release.
